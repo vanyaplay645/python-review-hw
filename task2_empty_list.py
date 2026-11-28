@@ -1,6 +1,8 @@
 def get_max(nums):
-    m = nums[0]
+    '''Получить максимальное значение из списка'''
+    if not nums: return None
+    maximum = nums[0]
     for n in nums:
-        if n > m:
-            m = n
-    return m
+        if n > maximum:
+            maximum = n
+    return maximum
