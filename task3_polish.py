@@ -1,6 +1,7 @@
-def even(nums):
+def filter_even(nums):
+    '''фильтр чисел'''
     res = []
-    for i in range(len(nums)):
-        if nums[i] % 2 == 0:
-            res.append(nums[i])
+    for n in nums:
+        if nums[n] % 2 == 0:
+            res.append(nums[n])
     return res
